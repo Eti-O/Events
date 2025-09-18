@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "T:\\Group A\\C#\\.net\\\u05D0\u05EA\u05D9 \u05D0\u05D5\u05E8\u05E0\u05D1\u05DA\\Lessn2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C7DD21-156D-4B18-A0FD-6300B7AD5E3F}|Lessn2\\Lessn2.csproj|t:\\group a\\c#\\.net\\\u05D0\u05EA\u05D9 \u05D0\u05D5\u05E8\u05E0\u05D1\u05DA\\lessn2\\lessn2\\controllers\\eventcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C7DD21-156D-4B18-A0FD-6300B7AD5E3F}|Lessn2\\Lessn2.csproj|solutionrelative:lessn2\\controllers\\eventcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2C7DD21-156D-4B18-A0FD-6300B7AD5E3F}|Lessn2\\Lessn2.csproj|t:\\group a\\c#\\.net\\\u05D0\u05EA\u05D9 \u05D0\u05D5\u05E8\u05E0\u05D1\u05DA\\lessn2\\lessn2\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2C7DD21-156D-4B18-A0FD-6300B7AD5E3F}|Lessn2\\Lessn2.csproj|solutionrelative:lessn2\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Event.cs",
+              "DocumentMoniker": "T:\\Group A\\C#\\.net\\\u05D0\u05EA\u05D9 \u05D0\u05D5\u05E8\u05E0\u05D1\u05DA\\Lessn2\\Lessn2\\Event.cs",
+              "RelativeDocumentMoniker": "Lessn2\\Event.cs",
+              "ToolTip": "T:\\Group A\\C#\\.net\\\u05D0\u05EA\u05D9 \u05D0\u05D5\u05E8\u05E0\u05D1\u05DA\\Lessn2\\Lessn2\\Event.cs",
+              "RelativeToolTip": "Lessn2\\Event.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T12:26:45.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EventControllers.cs",
+              "DocumentMoniker": "T:\\Group A\\C#\\.net\\\u05D0\u05EA\u05D9 \u05D0\u05D5\u05E8\u05E0\u05D1\u05DA\\Lessn2\\Lessn2\\Controllers\\EventControllers.cs",
+              "RelativeDocumentMoniker": "Lessn2\\Controllers\\EventControllers.cs",
+              "ToolTip": "T:\\Group A\\C#\\.net\\\u05D0\u05EA\u05D9 \u05D0\u05D5\u05E8\u05E0\u05D1\u05DA\\Lessn2\\Lessn2\\Controllers\\EventControllers.cs",
+              "RelativeToolTip": "Lessn2\\Controllers\\EventControllers.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T12:24:43.411Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
